@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>🤖 Chatbot AI SMA 3 Cikarang Selatan</h2>
+
+<form method="post">
+    <input type="text" name="message" placeholder="Tanya tentang sekolah..." required>
+    <button type="submit">Kirim</button>
+</form>
+
+{% if response %}
+<div class="response">
+    {{ response|safe }}
+</div>
+{% endif %}
+
+{% endblock %}

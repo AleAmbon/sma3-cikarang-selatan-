@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>{{ data.sekolah }}</h1>
+
+<p><b>Alamat:</b> {{ data.alamat }}</p>
+<p><b>Kepala Sekolah:</b> {{ data.kepala_sekolah }}</p>
+
+<h3>Visi</h3>
+<p>{{ data.visi }}</p>
+
+<h3>Misi</h3>
+<ul>
+    {% for m in data.misi %}
+    <li>{{ m }}</li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
